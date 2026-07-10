@@ -1,5 +1,5 @@
 .footer {
-	background: var(--ColorUI-BG_special);
+	background: var(--color-ui-bg-special);
 
 	@media (--not-small) {
 		box-sizing: border-box;

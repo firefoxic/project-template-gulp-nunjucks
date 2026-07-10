@@ -3,35 +3,41 @@
 	"type": "module",
 	"scripts": {
 		"help": "make help",
-		"prepare": "make setup"
+		"prepare": "git config --local core.hooksPath .githooks || true"
 	},
-	"engines": {
-		"node": ">=22.18",
-		"pnpm": ">=10.30"
+	"devEngines": {
+		"runtime": {
+			"name": "node",
+			"version": ">=26.14",
+			"onFail": "download"
+		},
+		"packageManager": {
+			"name": "pnpm",
+			"version": ">=12.26",
+			"onFail": "download"
+		}
 	},
 	"dependencies": {
-		"@fontsource-variable/roboto-flex": "^5.2.8",
-		"@fontsource-variable/roboto-mono": "^5.2.8"
+		"@fontsource-variable/roboto-flex": "^5",
+		"@fontsource-variable/roboto-mono": "^5"
 	},
 	"devDependencies": {
-		"@firefoxic/optimize": "^5.1.0",
-		"@firefoxic/oxlint-config": "^0.3.0",
-		"@firefoxic/stylelint-config": "^6.0.1",
-		"@firefoxic/utils": "^2.0.0",
-		"browser-sync": "^3.0.4",
-		"browserslist-to-esbuild": "^2.1.1",
-		"gulp": "^5.0.1",
-		"gulp-esbuild": "^0.14.1",
-		"gulp-nunjucks": "^6.1.0",
-		"gulp-plumber": "^1.2.1",
-		"gulp-postcss": "^10.0.0",
-		"html-minifier-terser": "^7.2.0",
-		"oxlint": "^1.51.0",
-		"postcss": "^8.5.8",
-		"postcss-import": "^16.1.1",
-		"postcss-lightningcss": "^1.0.2",
-		"postcss-url": "^10.1.3",
-		"stylelint": "^17.4.0",
-		"through2": "^4.0.2"
+		"@firefoxic/optimize": "^6",
+		"@firefoxic/oxlint-config": "~0.7",
+		"@firefoxic/stylelint-config": "^10",
+		"@firefoxic/utils": "^2",
+		"browser-sync": "^3",
+		"browserslist-to-esbuild": "^2",
+		"gulp": "^5",
+		"html-minifier-terser": "^7",
+		"nunjucks": "^3",
+		"oxlint": "^1",
+		"postcss": "^8",
+		"postcss-import": "^17",
+		"postcss-lightningcss": "^1",
+		"postcss-load-config": "^6",
+		"postcss-url": "^10",
+		"rolldown": "^1",
+		"stylelint": "^18"
 	}
 }

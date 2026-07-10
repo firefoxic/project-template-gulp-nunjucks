@@ -1,7 +1,7 @@
 .logo__link {
 	margin-block: 0.5em;
 	display: block flow-root;
-	font-family: var(--FontAccent-Family);
+	font-family: var(--font-accent-family);
 }
 
 .logo__image {

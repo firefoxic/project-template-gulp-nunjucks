@@ -1,19 +1,17 @@
 :root {
-	--ColorPalette-White: oklch(100% 0 0);
-	--ColorPalette-Black: oklch(0% 0 0);
-	--ColorPalette-Yellow: oklch(86% 0.17 90);
-	--ColorPalette-Cyan: oklch(86% 0.17 170);
+	--color-palette-white: oklch(1 0 0deg);
+	--color-palette-black: oklch(0 0 0deg);
+	--color-palette-yellow: oklch(0.86 0.17 90deg);
+	--color-palette-cyan: oklch(0.86 0.17 170deg);
+	--color-palette-gray-light: oklab(from var(--color-palette-white) calc(l * 0.95) a b);
+	--color-palette-gray-dark: oklab(from var(--color-palette-white) calc(l * 0.25) a b);
+	--color-ui-bg-page: light-dark(var(--color-palette-white), var(--color-palette-gray-dark));
+	--color-ui-bg-special: light-dark(var(--color-palette-gray-light), var(--color-palette-black));
+	--color-ui-text: light-dark(var(--color-palette-gray-dark), var(--color-palette-gray-light));
+	--color-ui-accent: light-dark(var(--color-palette-cyan), var(--color-palette-yellow));
 
-	--ColorPalette-Gray_light: oklab(from var(--ColorPalette-White) calc(l * 0.95) a b);
-	--ColorPalette-Gray_dark: oklab(from var(--ColorPalette-White) calc(l * 0.25) a b);
-
-	--ColorUI-BG_page: light-dark(var(--ColorPalette-White), var(--ColorPalette-Gray_dark));
-	--ColorUI-BG_special: light-dark(var(--ColorPalette-Gray_light), var(--ColorPalette-Black));
-	--ColorUI-Text: light-dark(var(--ColorPalette-Gray_dark), var(--ColorPalette-Gray_light));
-	--ColorUI-Accent: light-dark(var(--ColorPalette-Cyan), var(--ColorPalette-Yellow));
-
-	background-color: var(--ColorUI-BG_page);
-	color: var(--ColorUI-Text);
-	accent-color: var(--ColorUI-Accent);
+	background-color: var(--color-ui-bg-page);
+	color: var(--color-ui-text);
+	accent-color: var(--color-ui-accent);
 	color-scheme: light dark;
 }

@@ -1,22 +1,22 @@
-@property --Breakpoint-Min {
+@property --breakpoint-min {
 	syntax: "<integer>";
 	inherits: true;
 	initial-value: 320;
 }
 
-@property --Breakpoint-Max {
+@property --breakpoint-max {
 	syntax: "<integer>";
 	inherits: true;
 	initial-value: 1280;
 }
 
-@property --Rem-Min {
+@property --rem-min {
 	syntax: "<number>";
 	inherits: true;
 	initial-value: 1;
 }
 
-@property --Rem-Max {
+@property --rem-max {
 	syntax: "<number>";
 	inherits: true;
 	initial-value: 1.5;
@@ -24,25 +24,25 @@
 
 :root {
 	--ex-adjusted: 0.5;
-	--adjust-factor: calc(var(--ex-adjusted) / var(--FontMain-Ex));
-	--cap-adjusted: calc(var(--FontMain-Cap) * var(--ex-adjusted) / var(--FontMain-Ex));
-	--half-delta: calc((var(--FontMain-Ascent) - var(--FontMain-Descent)) / 2);
+	--adjust-factor: calc(var(--ex-adjusted) / var(--font-main-ex));
+	--cap-adjusted: calc(var(--font-main-cap) * var(--ex-adjusted) / var(--font-main-ex));
+	--half-delta: calc((var(--font-main-ascent) - var(--font-main-descent)) / 2);
 	--leading-trim-start: calc(0.5lh + 1em * var(--half-delta) * var(--adjust-factor) - 1em * var(--cap-adjusted));
 	--leading-trim-end: calc(0.5lh - 1em * var(--half-delta) * var(--adjust-factor));
 
 	line-height: 1.5;
 	font-size:
 		min(
-			1rem * var(--Rem-Min)
+			1rem * var(--rem-min)
 			+
-			16 * (var(--Rem-Max) - var(--Rem-Min))
+			16 * (var(--rem-max) - var(--rem-min))
 			*
-			(100vi - 1px * var(--Breakpoint-Min))
+			(100vi - 1px * var(--breakpoint-min))
 			/
-			(var(--Breakpoint-Max) - var(--Breakpoint-Min)),
-			1rem * var(--Rem-Max)
+			(var(--breakpoint-max) - var(--breakpoint-min)),
+			1rem * var(--rem-max)
 		);
-	font-family: var(--FontMain-Family);
+	font-family: var(--font-main-family);
 	font-size-adjust: ex-height var(--ex-adjusted);
 	text-size-adjust: 100%;
 }
@@ -61,7 +61,7 @@ blockquote {
 	margin-inline: 0;
 	margin-block: 1rlh;
 	padding: 1rlh;
-	background: var(--ColorUI-BG_special);
+	background: var(--color-ui-bg-special);
 	border-radius: 1rlh;
 }
 
@@ -73,7 +73,7 @@ figure {
 :is(h1, h2, h3, h4, h5, h6) {
 	font-size: calc(1rem * (1 + pow(2, (2 - var(--heading-level)))));
 	line-height: 1.2;
-	font-family: var(--FontAccent-Family);
+	font-family: var(--font-accent-family);
 	font-weight: calc((1 + 8 * log((var(--heading-level)), 6)) * 100);
 	text-wrap: balance;
 	hyphens: auto;

@@ -1,10 +1,10 @@
 .copyright {
-	font-family: var(--FontAccent-Family);
+	font-family: var(--font-accent-family);
 }
 
 .copyright__link {
 	&:hover {
-		color: var(--ColorUI-Accent);
+		color: var(--color-ui-accent);
 	}
 }
 

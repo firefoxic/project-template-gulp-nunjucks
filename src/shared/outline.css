@@ -59,7 +59,7 @@ body {
 			font-weight: 400;
 			white-space: pre;
 			text-transform: none;
-			color: oklch(100% 0 0);
+			color: oklch(1 0 0deg);
 			background: var(--outline-color);
 			opacity: 0.9;
 		}

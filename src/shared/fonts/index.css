@@ -1,23 +1,21 @@
-@import "../../../node_modules/@fontsource-variable/roboto-flex/wght.css";
-@import "../../../node_modules/@fontsource-variable/roboto-mono/wght.css";
-@import "../../../node_modules/@fontsource-variable/roboto-mono/wght-italic.css";
+@import url("../../../node_modules/@fontsource-variable/roboto-flex/wght.css");
+@import url("../../../node_modules/@fontsource-variable/roboto-mono/wght.css");
+@import url("../../../node_modules/@fontsource-variable/roboto-mono/wght-italic.css");
 
 :root {
-	--FontMain-Family: roboto flex variable, ui-sans-serif, sans-serif;
-	--FontMain-Ex: 0.513671875;
-	--FontMain-Cap: 0.7109375;
-	--FontMain-Ascent: 0.927734375;
-	--FontMain-Descent: 0.244140625;
-
-	--FontAccent-Family: var(--FontMain-Family);
-	--FontAccent-Ex: var(--FontMain-Ex);
-	--FontAccent-Cap: var(--FontMain-Cap);
-	--FontAccent-Ascent: var(--FontMain-Ascent);
-	--FontAccent-Descent: var(--FontMain-Descent);
-
-	--FontMono-Family: roboto mono variable, ui-monospace, monospace, monospace;
-	--FontMono-Ex: 0.5283203125;
-	--FontMono-Cap: 0.7109375;
-	--FontMono-Ascent: 1.0478515625;
-	--FontMono-Descent: 0.27099609375;
+	--font-main-family: roboto flex variable, ui-sans-serif, sans-serif;
+	--font-main-ex: 0.513671875;
+	--font-main-cap: 0.7109375;
+	--font-main-ascent: 0.927734375;
+	--font-main-descent: 0.244140625;
+	--font-accent-family: var(--font-main-family);
+	--font-accent-ex: var(--font-main-ex);
+	--font-accent-cap: var(--font-main-cap);
+	--font-accent-ascent: var(--font-main-ascent);
+	--font-accent-descent: var(--font-main-descent);
+	--font-mono-family: roboto mono variable, ui-monospace, monospace, monospace;
+	--font-mono-ex: 0.5283203125;
+	--font-mono-cap: 0.7109375;
+	--font-mono-ascent: 1.0478515625;
+	--font-mono-descent: 0.27099609375;
 }

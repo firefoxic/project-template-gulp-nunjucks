@@ -21,8 +21,7 @@
 		"aurora": {
 			"maxDensity": 2,
 			"formats": [
-				"avif",
-				"webp"
+				"avif"
 			],
 			"sizes": [
 				{
@@ -44,8 +43,7 @@
 		"eclipse": {
 			"maxDensity": 2,
 			"formats": [
-				"avif",
-				"webp"
+				"avif"
 			],
 			"sizes": [
 				{

@@ -1,16 +1,16 @@
-@property --ContentIndent-Min {
+@property --content-indent-min {
 	syntax: "<integer>";
 	inherits: false;
 	initial-value: 20;
 }
 
-@property --ContentIndent-Max {
+@property --content-indent-max {
 	syntax: "<integer>";
 	inherits: false;
 	initial-value: 40;
 }
 
-@property --ContentIndent {
+@property --content-indent {
 	syntax: "<length>";
 	inherits: true;
 	initial-value: 1rem;
@@ -26,20 +26,20 @@
 .page__centerer {
 	margin-inline:
 		clamp(
-			1px * var(--ContentIndent-Min),
-			1px * var(--ContentIndent-Min)
+			1px * var(--content-indent-min),
+			1px * var(--content-indent-min)
 			+
-			(var(--ContentIndent-Max) - var(--ContentIndent-Min))
+			(var(--content-indent-max) - var(--content-indent-min))
 			*
-			(100vi - 1px * var(--Breakpoint-Min))
+			(100vi - 1px * var(--breakpoint-min))
 			/
-			(var(--Breakpoint-Max) - var(--Breakpoint-Min)),
-			calc(1px * var(--ContentIndent-Max))
+			(var(--breakpoint-max) - var(--breakpoint-min)),
+			calc(1px * var(--content-indent-max))
 		);
 
 	@media (--only-large) {
 		margin-inline: auto;
-		inline-size: calc(1px * (var(--Breakpoint-Max) - 2 * var(--ContentIndent-Max)));
+		inline-size: calc(1px * (var(--breakpoint-max) - 2 * var(--content-indent-max)));
 	}
 }
 
