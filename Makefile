@@ -1,4 +1,8 @@
-export PATH := ./node_modules/.bin:$(PATH)
+SHELL := bash
+.SHELLFLAGS := -euo pipefail -c
+.ONESHELL:
+
+export PATH := $(CURDIR)/node_modules/.bin:$(PATH)
 
 help: ## 🧾 Print this message
 	$(call print_help)
@@ -68,8 +72,8 @@ define setup_githooks
 endef
 
 define print_help
-	@printf "\n\t📜 $(ANSI_BOLD)Available targets:$(ANSI_RESET)\n\n"
-	@grep -E '^[a-zA-Z0-9_-]+:.*?## ' $(MAKEFILE_LIST) \
+	@printf "\n    📜 $(ANSI_BOLD)Available targets:$(ANSI_RESET)\n\n"
+	grep -E '^[a-zA-Z0-9_-]+:.*?## ' $(MAKEFILE_LIST) \
 	| awk -F ':|##' '\
 	BEGIN { \
 		ANSI_BOLD_CYAN = "$(ANSI_BOLD_CYAN)"; \
@@ -81,7 +85,7 @@ define print_help
 	} \
 	END { \
 		for (i = 1; i <= NR; i++) { \
-			printf "\t%s%" max "s%s —%s\n", ANSI_BOLD_CYAN, targets[i], ANSI_RESET, descs[i]; \
+			printf "  %s%" max "s%s —%s\n", ANSI_BOLD_CYAN, targets[i], ANSI_RESET, descs[i]; \
 		} \
 		printf "\n" \
 	}'
