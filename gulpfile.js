@@ -6,7 +6,7 @@ import { getProjectRoot } from "@firefoxic/utils"
 import server from "browser-sync"
 import browserslistToEsbuild from "browserslist-to-esbuild"
 import { parallel, series, watch } from "gulp"
-import { minify } from "html-minifier-terser"
+import { minify } from "html-minifier"
 import nunjucks from "nunjucks"
 import postcss from "postcss"
 import postcssLoadConfig from "postcss-load-config"
@@ -93,6 +93,11 @@ async function renderPage (pagePath, data) {
 			conservativeCollapse: !IS_DEVELOPMENT,
 			decodeEntities: !IS_DEVELOPMENT,
 			removeComments: !IS_DEVELOPMENT,
+			collapseBooleanAttributes: !IS_DEVELOPMENT,
+			removeRedundantAttributes: !IS_DEVELOPMENT,
+			useShortDoctype: !IS_DEVELOPMENT,
+			removeAttributeQuotes: !IS_DEVELOPMENT,
+			sortAttributes: !IS_DEVELOPMENT,
 		})
 
 		let outPath = path.join(DIST, path.relative(PAGES, pagePath)).replace(path.extname(pagePath), `.html`)
