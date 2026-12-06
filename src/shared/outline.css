@@ -32,16 +32,16 @@ body {
 		outline-offset: calc(-1 * var(--outline-width));
 
 		&:hover {
-			--class-name: attr(class); /* stylelint-disable-line */
+			--class-name: attr(class);
 
 			&:not(:has(:hover)) {
 				--outline-width: 3px;
 
-				border-image: fill 0 linear-gradient(oklch(from var(--outline-color) l c h / 0.1) 0 100%);
-				box-shadow: 0 0 40px 8px oklch(from var(--outline-color) l c h / 0.5);
+				border-image: fill 0 linear-gradient(alpha(from var(--outline-color) / 0.1) 0 100%);
+				box-shadow: 0 0 40px 8px alpha(from var(--outline-color) / 0.5);
 			}
 
-			:not(:hover > &) { /* stylelint-disable-line */
+			:not(:hover > &) {
 				--class-name: initial;
 			}
 		}
@@ -65,7 +65,7 @@ body {
 		}
 	}
 
-	/* stylelint-disable */
+	/* stylelint-disable max-nesting-depth */
 	> * {
 		--hue-rotate-step: 0;
 
